@@ -2,6 +2,8 @@ import { defineConfig } from 'vitepress'
 
 // 源时 SourceTime 文档站配置（中英双语）
 const REPO_URL = 'https://github.com/BG7ZAG/source-time/'
+// 国内镜像仓库（GitCode）
+const MIRROR_URL = 'https://gitcode.com/BG7ZAG/source-time'
 
 // GitHub Pages 项目站点部署在 https://<user>.github.io/<repo>/ 下。
 // 本地开发保持根路径；CI 通过 DOCS_BASE 注入，自定义域名时设为 '/'。
@@ -34,6 +36,7 @@ export default defineConfig({
           { text: '首页', link: '/' },
           { text: '指南', link: '/guide/introduction', activeMatch: '/guide/' },
           { text: '应用市场', link: 'https://url.cloud.huawei.com/D0D1qLBUbK' },
+          { text: '国内镜像', link: MIRROR_URL },
           { text: '用户协议', link: '/agreement' },
           { text: '隐私政策', link: '/privacy' }
         ],
@@ -67,7 +70,7 @@ export default defineConfig({
         docFooter: { prev: '上一篇', next: '下一篇' },
         lastUpdated: { text: '最后更新于', formatOptions: { dateStyle: 'short', timeStyle: 'medium' } },
         footer: {
-          message: '本项目基于 MIT 协议开源 · 本地优先 · 隐私可控',
+          message: `本项目基于 MIT 协议开源 · 本地优先 · 隐私可控 · <a href="${MIRROR_URL}" target="_blank" rel="noreferrer">国内镜像</a>`,
           copyright: 'Copyright © 2026 源时 SourceTime'
         },
         darkModeSwitchLabel: '外观',
@@ -91,6 +94,7 @@ export default defineConfig({
           { text: 'Home', link: '/en/' },
           { text: 'Guide', link: '/en/guide/introduction', activeMatch: '/en/guide/' },
           { text: 'AppGallery', link: 'https://url.cloud.huawei.com/D0D1qLBUbK' },
+          { text: 'GitCode', link: MIRROR_URL },
           { text: 'Terms', link: '/en/agreement' },
           { text: 'Privacy', link: '/en/privacy' }
         ],
@@ -124,7 +128,7 @@ export default defineConfig({
         docFooter: { prev: 'Previous page', next: 'Next page' },
         lastUpdated: { text: 'Last updated', formatOptions: { dateStyle: 'short', timeStyle: 'medium' } },
         footer: {
-          message: 'Open sourced under the MIT License · Local-first · Privacy-respecting',
+          message: `Open sourced under the MIT License · Local-first · Privacy-respecting · <a href="${MIRROR_URL}" target="_blank" rel="noreferrer">GitCode mirror</a>`,
           copyright: 'Copyright © 2026 SourceTime'
         },
         darkModeSwitchLabel: 'Appearance',
