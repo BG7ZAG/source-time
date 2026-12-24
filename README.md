@@ -15,6 +15,8 @@
   <a href="https://url.cloud.huawei.com/D0D1qLBUbK">华为应用市场</a>
   &nbsp;·&nbsp;
   <a href="https://github.com/BG7ZAG/source-time">源码仓库</a>
+  &nbsp;·&nbsp;
+  <a href="https://gitcode.com/BG7ZAG/source-time">国内镜像</a>
 </p>
 
 鸿蒙 TOTP 动态口令工具｜本地离线优先｜WebDAV 端到端加密同步
@@ -225,4 +227,5 @@ npm run dev
 
 - 在线文档：<https://bg7zag.github.io/source-time/>
 - 源码仓库：<https://github.com/BG7ZAG/source-time>
+- 国内镜像：<https://gitcode.com/BG7ZAG/source-time>
 - 华为应用市场：&nbsp;<a href="https://url.cloud.huawei.com/D0D1qLBUbK"><picture><source media="(prefers-color-scheme: dark)" srcset="vitepress/public/badges/appgallery-badge-dark.png"><img src="vitepress/public/badges/appgallery-badge-light.png" alt="在华为应用市场下载源时" height="36" align="middle"></picture></a>
