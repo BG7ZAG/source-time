@@ -4,7 +4,7 @@
   "modelVersion": "26.0.0",
   "description": "源时（SourceTime）：开源鸿蒙 TOTP 动态口令工具，本地离线优先，支持 WebDAV 端到端加密同步。",
   "author": "bg7za",
-  "license": "MIT",
+  "license": "LicenseRef-MITNC-1.0",
   "dependencies": {
   },
   "devDependencies": {

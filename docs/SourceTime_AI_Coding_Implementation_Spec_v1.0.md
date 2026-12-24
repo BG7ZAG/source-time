@@ -3557,7 +3557,7 @@ UI 体验
 | Auto Pull | Startup, optional |
 | Conflict | Revision / UpdatedAt check |
 | Privacy | First-launch consent |
-| License | MIT / Apache-2.0（二选一） |
+| License | MITNC-1.0 |
 
 ---
 

@@ -20,7 +20,7 @@
 | 密钥保管 | Asset Store Kit（DEVICE_UNLOCKED 档）+ 可选 PIN 应用锁 |
 | 传输 | WebDAV 默认强制 https，明文 http 需用户在设置中显式开启 |
 | 发布构建 | 代码混淆（顶层名 + 文件名；属性名混淆关闭以保持既有密文兼容） |
-| 开源协议 | MIT（见 `LICENSE`） |
+| 开源协议 | MITNC-1.0（见 `LICENSE`） |
 
 ## 架构分层
 

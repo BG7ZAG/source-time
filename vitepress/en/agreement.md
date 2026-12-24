@@ -12,7 +12,7 @@ Welcome to SourceTime ("the App"). This agreement is made between you and the op
 ## 1. Scope
 
 1. These terms apply to all features of the App, including TOTP code generation, encrypted local storage, QR code scanning, clipboard copying, WebDAV sync and app lock.
-2. The App is open source under the MIT License. Use, modification and distribution of the source code are also governed by that license; these terms do not affect your rights under the MIT License.
+2. The App is open source under the MITNC-1.0 License. Use, modification and distribution of the source code are also governed by that license; these terms do not affect your rights under the MITNC-1.0 License.
 3. The App provides no account registration or login. You do not need to submit any identity information.
 
 ## 2. Service Description
@@ -46,7 +46,7 @@ The App does not collect or upload personal information. It processes only the c
 ## 6. Intellectual Property
 
 1. The App's name, icon, interface design and documentation belong to the operator.
-2. The source code is open source under the MIT License; you may use, modify and distribute it within the terms of that license.
+2. The source code is open source under the MITNC-1.0 License; you may use, modify and distribute it within the terms of that license.
 3. Secrets and codes you enter belong to you. The operator claims no rights over them.
 
 ## 7. Disclaimer

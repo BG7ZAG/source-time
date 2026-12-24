@@ -70,7 +70,7 @@ export default defineConfig({
         docFooter: { prev: '上一篇', next: '下一篇' },
         lastUpdated: { text: '最后更新于', formatOptions: { dateStyle: 'short', timeStyle: 'medium' } },
         footer: {
-          message: `本项目基于 MIT 协议开源 · 本地优先 · 隐私可控 · <a href="${MIRROR_URL}" target="_blank" rel="noreferrer">国内镜像</a>`,
+          message: `本项目基于 MITNC-1.0 协议开源 · 本地优先 · 隐私可控 · <a href="${MIRROR_URL}" target="_blank" rel="noreferrer">国内镜像</a>`,
           copyright: 'Copyright © 2026 源时 SourceTime'
         },
         darkModeSwitchLabel: '外观',
@@ -128,7 +128,7 @@ export default defineConfig({
         docFooter: { prev: 'Previous page', next: 'Next page' },
         lastUpdated: { text: 'Last updated', formatOptions: { dateStyle: 'short', timeStyle: 'medium' } },
         footer: {
-          message: `Open sourced under the MIT License · Local-first · Privacy-respecting · <a href="${MIRROR_URL}" target="_blank" rel="noreferrer">GitCode mirror</a>`,
+          message: `Open sourced under the MITNC-1.0 License · Local-first · Privacy-respecting · <a href="${MIRROR_URL}" target="_blank" rel="noreferrer">GitCode mirror</a>`,
           copyright: 'Copyright © 2026 SourceTime'
         },
         darkModeSwitchLabel: 'Appearance',
