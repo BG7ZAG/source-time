@@ -15,7 +15,7 @@ SourceTime is a local-first TOTP authenticator for HarmonyOS. We take your priva
 1. The App generates one-time codes locally on your device following RFC 6238.
 2. This policy covers all data processing in the App, including collection, encrypted local storage, runtime logs, WebDAV sync, clipboard use and data deletion.
 3. This policy covers the App only. WebDAV servers you configure, and system capabilities such as the clipboard and camera, are governed by their own providers or the operating system.
-4. The App is open source under the MIT License. You can review the source code to verify these statements.
+4. The App is open source under the MITNC-1.0 License. You can review the source code to verify these statements.
 
 ## 2. What We Process
 

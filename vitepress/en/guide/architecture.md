@@ -20,7 +20,7 @@
 | Key custody | Asset Store Kit (DEVICE_UNLOCKED class) + optional PIN app lock |
 | Transport | WebDAV defaults to https; plaintext http requires explicit opt-in in settings |
 | Release build | Code obfuscation (top-level names + file names; property-name obfuscation disabled to keep existing ciphertext compatible) |
-| License | MIT (see `LICENSE`) |
+| License | MITNC-1.0 (see `LICENSE`) |
 
 ## Layered architecture
 

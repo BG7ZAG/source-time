@@ -34,7 +34,7 @@
     },
     {
       "name": "policy_section_intro_body_4",
-      "value": "源时是开源应用（MIT 协议），源代码可供审查，你可以通过审查代码验证本政策的各项声明。"
+      "value": "源时是开源应用（MITNC-1.0 协议），源代码可供审查，你可以通过审查代码验证本政策的各项声明。"
     },
     {
       "name": "policy_section_purpose_title",
@@ -474,7 +474,7 @@
     },
     {
       "name": "policy_section_contact_body_3",
-      "value": "你也可以通过审查开源代码（MIT 协议）进一步了解数据处理细节。"
+      "value": "你也可以通过审查开源代码（MITNC-1.0 协议）进一步了解数据处理细节。"
     },
     {
       "name": "policy_footer_note",

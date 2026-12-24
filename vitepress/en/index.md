@@ -28,7 +28,7 @@ features:
     details: Back up to your own WebDAV server. Files are encrypted before upload, so the server only ever sees ciphertext, and every push creates a timestamped snapshot.
   - icon: 📖
     title: Fully Open Source · Auditable
-    details: No backdoors, no analytics, no tracking. Security you can audit, released under the MIT License.
+    details: No backdoors, no analytics, no tracking. Security you can audit, released under the MITNC-1.0 License.
   - icon: ⚡
     title: Lightweight · Native HarmonyOS
     details: Built natively for HarmonyOS NEXT (ArkTS / ArkUI) with a minimal card-based UI. Small, power-efficient, and adaptive to phones, tablets and foldables.
